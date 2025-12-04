@@ -1,10 +1,11 @@
-[gd_scene load_steps=6 format=3 uid="uid://coq6d3u6wnvs2"]
+[gd_scene load_steps=7 format=3 uid="uid://coq6d3u6wnvs2"]
 
 [ext_resource type="Script" uid="uid://dilh5jyuklov6" path="res://components/platform/platform.gd" id="1_dpc6h"]
+[ext_resource type="Texture2D" uid="uid://d8mop4tb0h47" path="res://assets/63a7eb88-4a33-49a4-b3dd-f38fcde84ecb.png" id="2_m2s26"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_i4vtk"]
 resource_local_to_scene = true
-size = Vector2(384, 40)
+size = Vector2(384, 138.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_o2vn2"]
 resource_local_to_scene = true
@@ -36,26 +37,36 @@ script = ExtResource("1_dpc6h")
 
 [node name="RigidBody2D" type="RigidBody2D" parent="."]
 unique_name_in_owner = true
+position = Vector2(0, 6)
 collision_layer = 4
 collision_mask = 0
 mass = 1000.0
 freeze = true
 
 [node name="Area2D" type="Area2D" parent="RigidBody2D"]
+position = Vector2(0, 37)
 
 [node name="AreaCollisionShape2D" type="CollisionShape2D" parent="RigidBody2D/Area2D"]
 unique_name_in_owner = true
-position = Vector2(0, -84)
+position = Vector2(-8, -38.25)
 shape = SubResource("RectangleShape2D_i4vtk")
-debug_color = Color(0.843463, 0.380052, 0, 0.42)
+debug_color = Color(0.74875766, 0.42739275, 0.46512908, 0.95686275)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D"]
 unique_name_in_owner = true
+position = Vector2(-6, -26.000002)
+scale = Vector2(0.98005825, 0.6482045)
 shape = SubResource("RectangleShape2D_o2vn2")
 
 [node name="Sprites" type="Node2D" parent="RigidBody2D"]
 unique_name_in_owner = true
+visible = false
 texture_filter = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D"]
+position = Vector2(-4.9999995, -14)
+scale = Vector2(-0.2500976, 0.46587145)
+texture = ExtResource("2_m2s26")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="RigidBody2D"]
 unique_name_in_owner = true

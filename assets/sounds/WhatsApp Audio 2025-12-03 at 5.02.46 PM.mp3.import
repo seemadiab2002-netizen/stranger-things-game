@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dqxxf3kko0p5h"
+path="res://.godot/imported/WhatsApp Audio 2025-12-03 at 5.02.46 PM.mp3-ecef67fbdef23548bad5225b91603adc.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/WhatsApp Audio 2025-12-03 at 5.02.46 PM.mp3"
+dest_files=["res://.godot/imported/WhatsApp Audio 2025-12-03 at 5.02.46 PM.mp3-ecef67fbdef23548bad5225b91603adc.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d2uesk6kurr2a"
-path="res://.godot/imported/tiles-threadbare.png-affe0e646b7083a37d6f23d8444f5ef9.ctex"
+uid="uid://3hqgy8ii8o5f"
+path="res://.godot/imported/image-removebg-preview (2).png-9e072332bf70869d06c8edf5c75aaecc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/tiles-threadbare.png"
-dest_files=["res://.godot/imported/tiles-threadbare.png-affe0e646b7083a37d6f23d8444f5ef9.ctex"]
+source_file="res://components/player/image-removebg-preview (2).png"
+dest_files=["res://.godot/imported/image-removebg-preview (2).png-9e072332bf70869d06c8edf5c75aaecc.ctex"]
 
 [params]
 

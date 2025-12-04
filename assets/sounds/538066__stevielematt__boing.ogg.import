@@ -1,14 +1,14 @@
 [remap]
 
-importer="oggvorbisstr"
-type="AudioStreamOggVorbis"
-uid="uid://bx1joarpc14j5"
-path="res://.godot/imported/538066__stevielematt__boing.ogg-597836a9032036f4f5fbbab88604eec3.oggvorbisstr"
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cxq35y4m71mdj"
+path="res://.godot/imported/538066__stevielematt__boing.ogg-597836a9032036f4f5fbbab88604eec3.mp3str"
 
 [deps]
 
 source_file="res://assets/sounds/538066__stevielematt__boing.ogg"
-dest_files=["res://.godot/imported/538066__stevielematt__boing.ogg-597836a9032036f4f5fbbab88604eec3.oggvorbisstr"]
+dest_files=["res://.godot/imported/538066__stevielematt__boing.ogg-597836a9032036f4f5fbbab88604eec3.mp3str"]
 
 [params]
 
